@@ -1,0 +1,183 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background: #8b8fa1;
+}
+
+header {
+  background: linear-gradient(90deg, #4b6cb7, #182848);
+  color: rgb(2, 35, 93);
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+header .logo {
+  font-size: 1.5em;
+  font-weight: 600;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: rgb(5, 154, 162);
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #15ad89;
+}
+
+
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.5)),
+    url('https://seniorclassproducts.com/cdn/shop/articles/zyanya-citlalli-C9pamXRgk14-unsplash_800x.jpg?v=1722901608')
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+
+.hero h1 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 25px;
+}
+
+.hero button {
+  background: #259b80;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #4f789a;
+}
+
+
+#requirements {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#requirements h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #c8c5d2;
+
+}
+
+.req-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.req-item {
+  background: rgb(92, 168, 208);
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 300px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.req-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(11, 112, 243, 0.2);
+}
+
+.req-item h3 {
+  color: #4b6cb7;
+  margin-bottom: 10px;
+}
+
+.req-item p {
+  font-size: 0.95em;
+  color: #555;
+}
+
+
+.contact {
+  background: #4b6cb7;
+  color: rgb(192, 146, 176);
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contact form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+.contact button {
+  background: #c4c2b8;
+  border: none;
+  padding: 12px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #e60909;
+}
+
+
+footer {
+  background: #021f50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  .req-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}

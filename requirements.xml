@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<requirements>
+  <requirement>
+    <title><u><b>SOFTWARE Engineer</b></u></title>
+    <description>Strong skills in Data Structures, Algorithms, and Programming Languages like C++/Java/Python.</description>
+    <cgpa>7.5</cgpa>
+  </requirement>
+  <requirement>
+    <title><u><b>DATA ANALYST Engineer</b></u></title>
+    <description>Knowledge of SQL, Excel, Python (Pandas/Numpy), and visualization tools (Tableau/PowerBI).</description>
+    <cgpa>7.0</cgpa>
+  </requirement>
+  <requirement>
+    <title><u><b>WEB DEV Engineer</b></u></title>
+    <description>Proficiency in HTML, CSS, JavaScript, and frameworks like React or Angular.</description>
+    <cgpa>6.5</cgpa>
+  </requirement>
+  <requirement>
+    <title><u><b>CLOUD Engineer</b></u></title>
+    <description>Experience with AWS/Azure, DevOps tools, and system security fundamentals.</description>
+    <cgpa>7.2</cgpa>
+  </requirement>
+  <requirement>
+    <title><u><b>AI Engineer</b></u></title>
+    <description>Strong skills in Data Structures, Algorithms, and Programming Languages like C++/Java/Python.</description>
+    <cgpa>7</cgpa>
+    </requirement>
+</requirements>
